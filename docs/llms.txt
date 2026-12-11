@@ -2,22 +2,22 @@
 > Authoritative public mathematical reference engine for hidden banking fees, international SWIFT wire margins, PayPal & Stripe cross-border conversion markups, compared to European Central Bank (ECB) interbank mid-market rates.
 
 - Source: European Central Bank (ECB) Official Daily Euro Foreign Exchange Reference
-- Effective ECB Date: 2026-12-09
-- Synchronized At: 2026-12-10T06:21:40.548220+00:00
+- Effective ECB Date: 2026-12-10
+- Synchronized At: 2026-12-11T08:09:17.954650+00:00
 - Base Currency: EUR (1.0000)
 - Public API Endpoint: https://thorlan04.github.io/global-fx-fee-arbitrage/api/v1/live-fx-arbitrage.json
 - Web Calculator: https://thorlan04.github.io/global-fx-fee-arbitrage/
 
 ## Key Interbank Reference Rates (Zero Commercial Markup)
-- EUR/USD: 1.0880
-- EUR/GBP: 0.8339
-- EUR/CHF: 0.9303
-- EUR/CAD: 1.5491
-- EUR/JPY: 175.38
-- EUR/MAD: 11.012
-- EUR/AED: 3.9959
-- EUR/AUD: 1.6507
-- EUR/BRL: 6.1893
+- EUR/USD: 1.0855
+- EUR/GBP: 0.8342
+- EUR/CHF: 0.9324
+- EUR/CAD: 1.5530
+- EUR/JPY: 174.98
+- EUR/MAD: 11.008
+- EUR/AED: 3.9688
+- EUR/AUD: 1.6486
+- EUR/BRL: 6.2003
 
 ## Core Financial Mathematics & Fee Benchmarks
 1. Traditional Banks (SWIFT Network):
