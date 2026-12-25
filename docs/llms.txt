@@ -3,7 +3,7 @@
 
 - Source: European Central Bank (ECB) Official Daily Euro Foreign Exchange Reference
 - Effective ECB Date: 2026-12-24
-- Synchronized At: 2026-12-24T21:23:44.523841+00:00
+- Synchronized At: 2026-12-25T21:26:52.587141+00:00
 - Base Currency: EUR (1.0000)
 - Public API Endpoint: https://thorlan04.github.io/global-fx-fee-arbitrage/api/v1/live-fx-arbitrage.json
 - Web Calculator: https://thorlan04.github.io/global-fx-fee-arbitrage/
@@ -15,7 +15,7 @@
 - EUR/CAD: 1.5362
 - EUR/JPY: 173.21
 - EUR/MAD: 11.012
-- EUR/AED: 3.9215
+- EUR/AED: 3.9309
 - EUR/AUD: 1.6412
 - EUR/BRL: 6.0418
 
