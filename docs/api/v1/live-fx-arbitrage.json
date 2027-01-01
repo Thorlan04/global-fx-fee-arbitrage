@@ -6,7 +6,7 @@
     "official_ecb_feed_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "base_currency": "EUR",
     "effective_date": "2026-12-31",
-    "synced_at_utc": "2026-12-31T22:02:57.535530+00:00",
+    "synced_at_utc": "2027-01-01T22:23:51.704433+00:00",
     "currency_count": 36,
     "disclaimer": "Les taux sont fournis à titre de référence mathématique publique selon la directive ECB/2007/7."
   },
@@ -41,11 +41,11 @@
     "SGD": 1.3794,
     "THB": 36.084,
     "ZAR": 19.1336,
-    "MAD": 10.91855,
-    "AED": 3.894117,
-    "SAR": 3.976294,
-    "CLP": 1089.628783,
-    "COP": 3630.866952,
+    "MAD": 10.887675,
+    "AED": 3.882609,
+    "SAR": 3.964542,
+    "CLP": 1084.565381,
+    "COP": 3683.984707,
     "BGN": 1.9558
   }
 }
